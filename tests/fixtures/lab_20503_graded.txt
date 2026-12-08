@@ -1,0 +1,26 @@
+Jump to your answer
+Status counts: 1 correct on time.
+1
+0
+0
+0
+0
+0
+Exercise 20503
+, correct
+Think Java by Downey and Mayfield
+Chapter 1: The way of the program
+1.4: The hello world program
+Due: 12/15/26
+Print Results
+Content Support
+Correct!
+Click to collapse.
+
+That was great!
+
+Use the up or down arrow keys to change the height.
+Your Submission
+Click to collapse.
+System.out.println("Hello, world");
+Use the up or down arrow keys to change the height.

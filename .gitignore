@@ -1,0 +1,16 @@
+# Local state: Chrome profile (signed-in session), extension signing key, caches, captures
+.codelab/
+.venv/
+__pycache__/
+*.pyc
+
+# Never publish keys, databases or logs
+.env
+*.pem
+*.key
+.codelab-api-key
+*.db
+*.sqlite
+*.log
+
+.DS_Store

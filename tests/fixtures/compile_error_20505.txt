@@ -1,0 +1,60 @@
+Print Results
+Content Support
+Compilation Error(s) for 20505
+Click to collapse.
+There is no need for a main method. Just write a statement, not a method, class or program.
+There is no need to declare anything in this exercise.
+Unexpected operators or symbols: { ... } [ ]
+Unexpected: String
+Unexpected: public
+Unexpected: static
+Unexpected: Main
+Unexpected: args
+Unexpected: main
+Unexpected: void
+Unexpected: class
+You should use: print or println
+Use the up or down arrow keys to change the height.
+Compiler Errors
+Click to collapse.
+Harness.java:8: error: illegal start of expression
+		public class Main {
+		^
+Harness.java:17: error: class, interface, or enum expected
+}
+^
+2 errors
+
+Our Code (in grey)
+Your Code (bolded, in white)
+import java.util.*;
+import java.io.*;
+
+class Harness {
+	public static void main(String [] args) throws Exception {
+
+
+		
+public class Main {
+		    public static void main(String[] args) {
+		        System.out.println("Turing, Alan");
+		    }
+		}
+
+	}
+
+
+}
+
+Use the up or down arrow keys to change the height.
+Your Submission
+Click to collapse.
+public class Main {
+
+    public static void main(String[] args) {
+
+        System.out.println("Turing, Alan");
+
+    }
+
+}

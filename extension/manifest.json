@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "CodeLab Draft",
+  "version": "2.0",
+  "description": "One click: answers the open CodeLab exercise, submits it, and moves on to the next one. Click again to stop.",
+  "action": {
+    "default_title": "CodeLab Draft: click to auto-answer and submit; click again to stop. Right-click: draft only.",
+    "default_icon": {
+      "16": "icon16.png",
+      "32": "icon32.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "nativeMessaging",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "https://codelab.turingscraft.com/*"
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0FdyAqoQK2mmyGjJquT1f/SZjNMCQdzpyTblDX1icANtXrfWpSfv7UkD37b2rnV+VMaS5oqGZlTkBVYpe7821OKROGRQohgZsdj1Kc0/eoZQAL4rYFu2Pvzg/zpOIkEvVOPoLybRJtLbJxZ6djAJ7fkMGsc5ggFcvyaOD8QmjeCA/B4h0oZc681f5XpkGzR+q/8wJeCjAzEJO4n5lQ2ZMQ10IviAP+trnAcHGpMGTE43k4SVAo0GC2t6FciUqBj9tdvwoxydOrn1GFQQ0Dx5nuEG1dy7yAMbgOjVjNRSGOgVlwAPsWsU2f1+S5pkqbJUwwZWTQkwcaCo+cSu3csN4wIDAQAB"
+}

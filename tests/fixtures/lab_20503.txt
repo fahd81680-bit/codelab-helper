@@ -1,0 +1,40 @@
+Jump to your answer
+Status counts: 1 not attempted.
+0
+0
+0
+0
+0
+1
+Exercise 20503
+, not attempted
+Think Java by Downey and Mayfield
+Chapter 1: The way of the program
+1.4: The hello world program
+Due: 12/15/26
+Instructions for 20503
+Click to collapse.
+
+Write a statement that prints Hello, world to  the screen.
+
+Additional Notes: Regarding your code's standard output, CodeLab will check for case errors and will check whitespace (tabs, spaces, newlines) exactly except that it will ignore all trailing whitespace.
+
+Use the up or down arrow keys to change the height.
+Sample Run #1 of 1
+Click to collapse.
+Interactive
+Session
+Display stdin
+Display stdout
+SHOW ALL INVISIBLES
+Hello,
+•
+world
+↵
+Use the up or down arrow keys to change the height.
+Submit
+History:
+(No Submissions)
+Press Enter to start editing, and Escape to stop. While editing, Ctrl+Enter submits.If you use a screen reader, turn on "Screen reader mode" in Settings.
+1
+Type your solution here...
